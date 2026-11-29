@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-11-29T13:00:46.382Z",
+  "last_updated": "2026-11-29T13:40:42.941Z",
   "system_status": "all_systems_operational",
   "api_services": [
     {
       "id": "bbs",
       "name": "24.anon API",
       "status": "operational",
-      "latency_ms": 387,
+      "latency_ms": 351,
       "details": {
         "success": true,
         "status": "ok",
-        "timestamp": 1795957244
+        "timestamp": 1795959641
       },
       "code": 200
     },
@@ -21,7 +21,7 @@
       "latency_ms": 141,
       "details": {
         "status": "ok",
-        "timestamp": 1795957244113,
+        "timestamp": 1795959641470,
         "dependencies": {
           "kv": "ok",
           "ai": "ok"
@@ -33,10 +33,10 @@
       "id": "support",
       "name": "サポートお問い合わせ API",
       "status": "operational",
-      "latency_ms": 123,
+      "latency_ms": 131,
       "details": {
         "status": "ok",
-        "timestamp": 1795957244179,
+        "timestamp": 1795959641512,
         "dependencies": {
           "kv": "ok",
           "resend": "ready"
@@ -48,10 +48,10 @@
       "id": "accounts",
       "name": "Heyeteアカウント API",
       "status": "operational",
-      "latency_ms": 285,
+      "latency_ms": 287,
       "details": {
         "status": "ok",
-        "timestamp": 1795957244284,
+        "timestamp": 1795959641607,
         "dependencies": {
           "db": "ok",
           "session_kv": "ok"
@@ -65,7 +65,7 @@
       "id": "web-top",
       "name": "総合トップサイト",
       "status": "operational",
-      "latency_ms": 163,
+      "latency_ms": 156,
       "code": 200
     },
     {
@@ -79,77 +79,77 @@
       "id": "web-accounts",
       "name": "Heyeteアカウントログイン等",
       "status": "operational",
-      "latency_ms": 51,
+      "latency_ms": 36,
       "code": 200
     },
     {
       "id": "web-ruruna",
       "name": "Ruruna AI",
       "status": "operational",
-      "latency_ms": 320,
+      "latency_ms": 186,
       "code": 200
     },
     {
       "id": "web-anon",
       "name": "24.anon",
       "status": "operational",
-      "latency_ms": 158,
+      "latency_ms": 131,
       "code": 200
     },
     {
       "id": "web-news",
       "name": "Heyete News",
       "status": "operational",
-      "latency_ms": 159,
+      "latency_ms": 148,
       "code": 200
     },
     {
       "id": "web-blog",
       "name": "Heyete Blog",
       "status": "operational",
-      "latency_ms": 150,
+      "latency_ms": 129,
       "code": 200
     },
     {
       "id": "web-dev",
       "name": "Heyete Developer",
       "status": "operational",
-      "latency_ms": 154,
+      "latency_ms": 125,
       "code": 200
     },
     {
       "id": "web-corp",
       "name": "コーポレートサイト",
       "status": "operational",
-      "latency_ms": 162,
+      "latency_ms": 167,
       "code": 200
     },
     {
       "id": "web-policies",
       "name": "規約とポリシー",
       "status": "operational",
-      "latency_ms": 82,
+      "latency_ms": 75,
       "code": 200
     },
     {
       "id": "web-support",
       "name": "サポートお問い合わせ",
       "status": "operational",
-      "latency_ms": 102,
+      "latency_ms": 82,
       "code": 200
     },
     {
       "id": "web-docs",
       "name": "資料サイト",
       "status": "operational",
-      "latency_ms": 160,
+      "latency_ms": 163,
       "code": 200
     },
     {
       "id": "web-anon-lite",
       "name": "24.anon 軽量版",
       "status": "operational",
-      "latency_ms": 420,
+      "latency_ms": 367,
       "code": 200
     }
   ]
